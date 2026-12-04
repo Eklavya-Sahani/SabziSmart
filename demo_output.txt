@@ -1,0 +1,39 @@
+
+========== SABZISMART ==========
+Vegetable Demand & Waste Reduction Assistant
+Rows read: 24 | Valid: 24 | Invalid: 0
+
+========== OVERALL SUMMARY ==========
+Total purchased : 661.00 kg
+Total sold      : 564.00 kg
+Total unsold    : 97.00 kg
+Estimated value of unsold stock at purchase cost: Rs. 2,170.00
+
+========== VEGETABLE-WISE INSIGHTS ==========
+Onion           | Sold:  190.00 kg | Unsold:   26.00 kg | Unsold rate:  12.0%
+Potato          | Sold:  225.00 kg | Unsold:   39.00 kg | Unsold rate:  14.8%
+Tomato          | Sold:  149.00 kg | Unsold:   32.00 kg | Unsold rate:  17.7%
+
+========== TOMORROW'S PURCHASE SUGGESTION ==========
+Safety buffer: 10%
+Onion           | Avg sales:  24.67 kg | Usable leftover:   3.00 kg | Buy:  24.13 kg
+Potato          | Avg sales:  30.00 kg | Usable leftover:   5.00 kg | Buy:  28.00 kg
+Tomato          | Avg sales:  19.67 kg | Usable leftover:   4.00 kg | Buy:  17.63 kg
+
+IMPORTANT
+- Suggestions are simple historical averages, not guaranteed forecasts.
+- The tool assumes all recorded unsold stock is usable; remove spoiled stock from usable inventory.
+- It does not account for weather, festivals, price changes, or sudden demand shifts.
+- Verify recommendations with the vendor before purchasing.
+=======================================
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
